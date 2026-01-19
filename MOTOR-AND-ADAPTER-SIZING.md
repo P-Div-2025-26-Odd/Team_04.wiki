@@ -21,7 +21,7 @@ Therefore the motor selected is 30 RPM DC geared motor<br>
 with torque rating of 0.301 kg·cm<br>
 ##  9.2 Adapter sizing calculations<br>
 <br>
-**Adapter selection**<br>
+Adapter selection<br>
 Power value = 2*5*1.2 =12V<br>
 <br>
 BASED ON THE POWER VALUE CALCULATIONS A 12V-2A ADAPTER IS SUITABLE TO RUN THE MOTORS.<br>
