@@ -1,5 +1,5 @@
 ## **9.1 Motor sizing calculations**
-__**Along X-axis motor calculations**
+**Along X-axis motor calculations**
 Total mass(m) = 853g =0.853kg
 Force required to lift the load(F)
 F = u*m*g
