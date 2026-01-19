@@ -1,4 +1,4 @@
-**## 9.1 Motor sizing calculations**
+## 9.1 Motor sizing calculations
 
 **Along X-axis motor calculations<br>**
 Total mass (m) = 853 g = 0.853 kg<br>
@@ -19,7 +19,7 @@ Tmax = 29.4919 mN<br>
 <br>
 Therefore the motor selected is 30 RPM DC geared motor<br>
 with torque rating of 0.301 kg·cm<br>
-**##  9.2 Adapter sizing calculations**<br>
+##  9.2 Adapter sizing calculations<br>
 <br>
 **Adapter selection**<br>
 Power value = 2*5*1.2 =12V<br>
