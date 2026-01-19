@@ -1,15 +1,21 @@
-## **9.1 Motor sizing calculations**
-**Along X-axis motor calculations**
-Total mass(m) = 853g =0.853kg
-Force required to lift the load(F)
-F = u*m*g
-F = 0.4*0.853*9.8
-F = 3.34376N
-r = 0.6cm
-T = r*F
-T = 0.6*3.34376*9.8mN
-T = 19.6613088mN
-Tmax = 19.6613088*1.5mN
-Tmax = 29.4919mN
+## 9.1 Motor sizing calculations
 
-Therefore the motor selected is 30 RPM DC geared motor with torque rating of 0.301 kgcm
+Along X-axis motor calculations<br>
+Total mass (m) = 853 g = 0.853 kg<br>
+<br>
+Force required to lift the load (F)<br>
+F = μ × m × g<br>
+F = 0.4 × 0.853 × 9.8<br>
+F = 3.34376 N<br>
+<br>
+r = 0.6 cm<br>
+<br>
+T = r × F<br>
+T = 0.6 × 3.34376<br>
+T = 19.6613 mN<br>
+<br>
+Tmax = 19.6613 × 1.5<br>
+Tmax = 29.4919 mN<br>
+<br>
+Therefore the motor selected is 30 RPM DC geared motor<br>
+with torque rating of 0.301 kg·cm
